@@ -19,3 +19,7 @@ Array of filenames for commands loaded at startup, relative to the root of the b
 ## playing
 
 Optional. If set, the bot claims its playing the game described by this string at startup. Mostly used to tell funny stuff instead of the actual game you're currently playing.
+
+## seenLastMsgs
+
+Number of most recent messages in the channel logs to fetch for the `seen` command, if loaded.
