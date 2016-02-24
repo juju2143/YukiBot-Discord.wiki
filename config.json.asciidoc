@@ -1,0 +1,21 @@
+`config.json` is the main configuration file for the bot, written in JSON format. An example is provided as `config.example.json` which you should copy to `config.json` and edit to your likings. This page attempts to document every option provided by the config file.
+
+## email
+
+The email address you use to login to your Discord account. Nothing refrains you from doing that, but it is recommended you use a separate account for your bot for various reasons, trust me, it will make your life easier.
+
+## password
+
+The password to your Discord account.
+
+## cmdchar
+
+The bot looks for messages beginning with this string and processes them as commands.
+
+## cmds
+
+Array of filenames for commands loaded at startup, relative to the root of the bot. Look for commands in the `cmds/` directory, you can load them as, for instance, `"cmds/test.js"`. If you want to make your own, you can look at the documentation: [[Commands]]
+
+## playing
+
+Optional. If set, the bot claims its playing the game described by this string at startup. Mostly used to tell funny stuff instead of the actual game you're currently playing.
